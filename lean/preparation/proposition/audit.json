@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At two points a product equal to one requires three nonempty families and the chosen sets must all be empty.",
+      "clause": "source-result",
+      "conclusion": "Both the upper bound for the product and the necessary and sufficient common powerset condition for equality are present.",
+      "definitions": "The union condition is that the cardinality of every union of one member from each family is at most n minus two.",
+      "dependencies": "Finset powerset preserves all choices of subsets and the product uses the three family cardinalities.",
+      "hypotheses": "A ground set of at least two points permits an omitted pair and the target tests the cross condition on all triples.",
+      "nonvacuity": "Taking the powerset of the same n minus two point subset in all three inputs attains equality.",
+      "quantifiers": "Three arbitrary families are quantified, with all independent choices tested whenever the families are nonempty.",
+      "scope_and_credit": "The arXiv paper recalls the result as Theorem two dot one and credits the 1991 article by Frankl.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "00c0fea99b922de5ac315c56502d5e1520b5f1250901a51b21948b7c55bc0e4e",
+  "repository": "lean4human/L4H-20261215-013600-8DBF-CrossTwoUnionProductBound",
+  "reviewer_operation": "site-review-m-0mBojGU_Niei51o644RWeeExLfSDSBPo2SriSZ9lA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the complete claim at Section 2, Theorem 2.1, page 2 against the frozen source and its definitions. The frozen target contains the full bound and both directions of its equality statement.",
+  "source_digest": "1d82e35f94dc10c02e719149be9d1d36caf858470de1479a44d9a6a140e667f0",
+  "target_id": "proposition"
+}

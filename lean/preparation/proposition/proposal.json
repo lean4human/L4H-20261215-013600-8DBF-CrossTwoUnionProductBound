@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Theorem 2.1 ( [ F91 ] ) . Suppose that $\\mathcal{F}_{1},\\mathcal{F}_{2},\\mathcal{F}_{3}\\subset 2^{[n]}$ are cross $2$ -union. Then $|\\mathcal{F}_{1}|\\,|\\mathcal{F}_{2}|\\,|\\mathcal{F}_{3}|\\leq\\bigl(2^{n-2}\\bigr)^{3}$ (2.1) with equality holding if and only if for some $(n-2)$ -set $Z\\subset[n]$ , $\\mathcal{F}_{1}=\\mathcal{F}_{2}=\\mathcal{F}_{3}=2^{Z}$ .",
+      "id": "source-result",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ n : ℕ, 2 ≤ n → ∀ F G H : Family n,\n    (∀ A ∈ F, ∀ B ∈ G, ∀ C ∈ H, (A ∪ B ∪ C).card + 2 ≤ n) →\n    (F.card * G.card * H.card ≤ (2 ^ (n - 2)) ^ 3) ∧\n    (F.card * G.card * H.card = (2 ^ (n - 2)) ^ 3 ↔\n      ∃ Z : Finset (Fin n), Z.card = n - 2 ∧\n        F = Z.powerset ∧ G = Z.powerset ∧ H = Z.powerset)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-34e8b4c7bbb559b4cf5daa773b5807d4993bc9b5",
+  "reading": {
+    "en": {
+      "contribution": "The cross condition quantifies independently over the three families, and the equality statement records a single common distinguished subset.",
+      "credit": "Peter Frankl supplied the cited multiply intersecting family result.",
+      "motivation": "This result isolates a step in the finite union family argument so its hypotheses and conclusion can be checked independently.",
+      "statement": "If every union of one member from each of three families misses at least two points, the product of their sizes is at most $(2^{n-2})^3$. Equality holds exactly when all three are the power set of the same $(n-2)$-element subset.",
+      "title": "A product bound for three cross two-union families"
+    },
+    "zh": {
+      "contribution": "三个集合族的成员分别独立选取，形式命题保留大小乘积上界与等号条件。",
+      "credit": "此多重相交集合族定理出自 Peter Frankl。",
+      "motivation": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。",
+      "statement": "若分别从三个集合族各取一个成员所得的并集总会遗漏至少两点，则族大小之积至多为 $(2^{n-2})^3$。等号成立当且仅当三个族都是同一个 $n-2$ 元子集的幂集。",
+      "title": "三个交叉二缺口并集族的大小乘积界"
+    }
+  },
+  "repository": "lean4human/L4H-20261215-013600-8DBF-CrossTwoUnionProductBound",
+  "review_scope": {
+    "boundary_cases": "The cross condition quantifies independently over the three families, and the equality statement records a single common distinguished subset.",
+    "correspondence": {
+      "conclusion": "The cross condition quantifies independently over the three families, and the equality statement records a single common distinguished subset.",
+      "correspondence": "The cross condition quantifies independently over the three families, and the equality statement records a single common distinguished subset.",
+      "definitions": "The ground set is the labeled finite set of the indicated size. A family consists of distinct subsets. Degrees count family members containing the point. Choices of members allow repetition.",
+      "hypotheses": "The cross condition quantifies independently over the three families, and the equality statement records a single common distinguished subset.",
+      "reviewer": "site-review-m-0mBojGU_Niei51o644RWeeExLfSDSBPo2SriSZ9lA",
+      "scope": "Section 2, Theorem 2.1, page 2",
+      "source_statement": "The cross condition quantifies independently over the three families, and the equality statement records a single common distinguished subset."
+    },
+    "dependencies": "Mathlib finite sets, products and sums, and real square roots and powers for the Fourier bound.",
+    "domains": "Finite subsets, finite families, natural cardinalities and real scalars where indicated.",
+    "nonvacuity": "The finite domain includes empty families when coverage or nonemptiness is not required. A singleton family or a family of all singletons supplies a finite test in the relevant positive ground-set cases.",
+    "preparer": "site-publication-34e8b4c7bbb559b4cf5daa773b5807d4993bc9b5",
+    "reviewer": "site-review-m-0mBojGU_Niei51o644RWeeExLfSDSBPo2SriSZ9lA",
+    "source_sha256": "1d82e35f94dc10c02e719149be9d1d36caf858470de1479a44d9a6a140e667f0",
+    "target_digest": "435d6209882d0354faa7cda6607ed4ddc9a1e97913128b2f17c9be2eabc5b8eb"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Peter Frankl"
+    ],
+    "locator": "Section 2, Theorem 2.1, page 2",
+    "path": "README.md",
+    "prior_credit": "Peter Frankl supplied the cited multiply intersecting family result.",
+    "revision": "34e8b4c7bbb559b4cf5daa773b5807d4993bc9b5",
+    "sha256": "1d82e35f94dc10c02e719149be9d1d36caf858470de1479a44d9a6a140e667f0"
+  },
+  "source_digest": "1d82e35f94dc10c02e719149be9d1d36caf858470de1479a44d9a6a140e667f0",
+  "sources": {
+    "README.md": {
+      "sha256": "1d82e35f94dc10c02e719149be9d1d36caf858470de1479a44d9a6a140e667f0"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Fintype.Powerset\nimport Mathlib.Algebra.BigOperators.Group.Finset.Basic\nimport Mathlib.Analysis.Real.Sqrt\n\nopen scoped BigOperators\n\nabbrev Family (n : ℕ) := Finset (Finset (Fin n))\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, 2 ≤ n → ∀ F G H : Family n,\n    (∀ A ∈ F, ∀ B ∈ G, ∀ C ∈ H, (A ∪ B ∪ C).card + 2 ≤ n) →\n    (F.card * G.card * H.card ≤ (2 ^ (n - 2)) ^ 3) ∧\n    (F.card * G.card * H.card = (2 ^ (n - 2)) ^ 3 ↔\n      ∃ Z : Finset (Fin n), Z.card = n - 2 ∧\n        F = Z.powerset ∧ G = Z.powerset ∧ H = Z.powerset)\n",
+    "state": "preparing",
+    "target_digest": "435d6209882d0354faa7cda6607ed4ddc9a1e97913128b2f17c9be2eabc5b8eb"
+  },
+  "target_id": "proposition"
+}
