@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-013600-8DBF-CrossTwoUnionProductBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "435d6209882d0354faa7cda6607ed4ddc9a1e97913128b2f17c9be2eabc5b8eb",
+      "source": {
+        "revision": "34e8b4c7bbb559b4cf5daa773b5807d4993bc9b5",
+        "path": "README.md",
+        "sha256": "1d82e35f94dc10c02e719149be9d1d36caf858470de1479a44d9a6a140e667f0",
+        "authors": [
+          "Peter Frankl"
+        ],
+        "locator": "Section 2, Theorem 2.1, page 2",
+        "prior_credit": "Peter Frankl supplied the cited multiply intersecting family result."
+      },
+      "reading": {
+        "en": {
+          "statement": "If every union of one member from each of three families misses at least two points, the product of their sizes is at most $(2^{n-2})^3$. Equality holds exactly when all three are the power set of the same $(n-2)$-element subset.",
+          "title": "A product bound for three cross two-union families",
+          "value": "This result isolates a step in the finite union family argument so its hypotheses and conclusion can be checked independently."
+        },
+        "zh": {
+          "statement": "若分别从三个集合族各取一个成员所得的并集总会遗漏至少两点，则族大小之积至多为 $(2^{n-2})^3$。等号成立当且仅当三个族都是同一个 $n-2$ 元子集的幂集。",
+          "title": "三个交叉二缺口并集族的大小乘积界",
+          "value": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。"
+        }
+      }
+    }
+  }
 }
